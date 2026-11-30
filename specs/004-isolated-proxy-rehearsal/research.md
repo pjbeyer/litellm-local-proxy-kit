@@ -12,7 +12,9 @@
 
 The shipped schema and exact-byte tests cover retained data and descriptor checks once a storage boundary supplies an admitted descriptor. They do not prove pre-traversal protected-root or mount admission: Darwin’s `O_RESOLVE_BENEATH` and `O_NOFOLLOW_ANY` restrict lookup but do not provide that guarantee, and checking mount flags after opening is too late. The draft replaces the routine directory interface with one independently pinned stdin bundle. A closed JSON envelope using standard Base64 preserves the exact reviewed byte sequences without archive extraction, decompression, filesystem metadata or a new dependency. The checker never opens a proposal input path. The operator controls the producer; stream validation is not evidence of where the producer obtained bytes. Native root and image admission are unchanged.
 
-The standalone command and Make target remain unwired. T012 still needs an independently provisioned trust record and a bootstrap that binds the verified interpreter and startup dependencies to the objects actually loaded. Hashing a Python installation from inside an already running interpreter does not satisfy that requirement. The bundle change neither proves startup continuity nor makes the schema tests SC-005 workstation evidence.
+The standalone command and Make target are wired for the [offline experiment](../../docs/rehearsal-configuration-check.md), not qualified for routine release. T012 still needs an independently provisioned trust record and a bootstrap that binds the verified interpreter and startup dependencies to the objects actually loaded. Hashing a Python installation from inside an already running interpreter does not satisfy that requirement. Neither bundle admission nor the experiment proves startup continuity or satisfies SC-005 on a qualified workstation.
+
+The [draft startup-trust amendment](startup-trust-amendment.md) proposes evaluating Apple’s verified OS as the platform trust root without relaxing exact-byte verification for non-platform code. It does not change the active contract or qualify an installation.
 
 ## Use an offline macOS guest for the first native backend
 
