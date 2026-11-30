@@ -1,0 +1,32 @@
+specs/004-isolated-proxy-rehearsal/startup-trust-amendment.md
+  s_c7daa155faac35::t_e695477fbfd7f2 23
+  s_c7daa155faac35::t_94128426e84bca 12-16
+  s_6116180fa86c2d::t_71817fd85c3882 3
+  s_c7daa155faac35::t_01ada879d668ab 1-2,4-11,17-22,24-32
+specs/004-isolated-proxy-rehearsal/research.md
+  s_c7daa155faac35::t_bb93012d853bd6 15-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "92b389e7a0e44bd84df7576e5435e25a7afea0dd",
+  "prompts": {},
+  "sessions": {
+    "s_6116180fa86c2d": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261129_214355_c57952",
+        "model": "unknown"
+      },
+      "human_author": null
+    },
+    "s_c7daa155faac35": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261129_213310_cb5b4c",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
