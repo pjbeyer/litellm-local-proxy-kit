@@ -1,0 +1,23 @@
+tests/test_owner_maintenance.py
+  s_6ee5f0a3b6a3cc::t_50f376f2922e00 178-203
+  s_6ee5f0a3b6a3cc::t_c535c57abd3200 177
+  s_6ee5f0a3b6a3cc::t_f64e5033e3ca6d 204-205
+specs/003-restart-controller/tasks.md
+  s_6ee5f0a3b6a3cc::t_01d04385502d94 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "88e18934a04d4e74f21bea7244d1a28e6e5e7ad5",
+  "prompts": {},
+  "sessions": {
+    "s_6ee5f0a3b6a3cc": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261130_212418_088196",
+        "model": "smart-router"
+      },
+      "human_author": null
+    }
+  }
+}
