@@ -1,0 +1,25 @@
+specs/004-isolated-proxy-rehearsal/contracts/configuration-check.md
+  s_04d4d06d4888d8::t_003f2201457ffe 24
+specs/004-isolated-proxy-rehearsal/data-model.md
+  s_04d4d06d4888d8::t_61646f167ffb40 15
+specs/004-isolated-proxy-rehearsal/research.md
+  s_04d4d06d4888d8::t_4f7cbcbb10fce0 37
+specs/004-isolated-proxy-rehearsal/spec.md
+  s_04d4d06d4888d8::t_54d9c349302360 65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "acc1a0dca45bbed0de8f8033a81f73212a1e09ab",
+  "prompts": {},
+  "sessions": {
+    "s_04d4d06d4888d8": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261130_211006_5b292c",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
