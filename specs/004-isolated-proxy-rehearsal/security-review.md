@@ -1,5 +1,7 @@
 # Plan and task security review: isolated rehearsal
 
+**Current revision:** The macOS startup-trust revision needs its own exact-packet review and owner validation. The results below are historical; none establishes startup continuity, validates this revision, or authorizes host changes. The checker remains experimental.
+
 Two independent read-only Codex subscription reviews evaluated the initial plan and tasks. The plan pass reported five high and one medium design findings; the tasks pass reported one high and two medium, including overlaps. These were document reviews, not evidence that a backend or candidate ran.
 
 ## Dispositions

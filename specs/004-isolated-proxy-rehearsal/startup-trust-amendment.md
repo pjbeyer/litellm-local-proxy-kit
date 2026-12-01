@@ -1,6 +1,6 @@
 # Draft amendment: use verified macOS for routine startup
 
-**Status: evaluation draft.** Use Apple-verified macOS as the proposed platform trust root for the routine check on Apple silicon. Keep exact-byte verification for Python, PyYAML, kit code, and other non-platform dependencies. No host has been qualified under this proposal. The active contract is unchanged. This draft grants no implementation, provisioning, qualification, or release authority.
+**Status: design record, superseded in substance by the current normative packet.** The [routine contract](contracts/configuration-check.md#trusted-startup-boundary) and [platform profile](data-model.md#routine-platform-profile) carry the binding requirements, including record authentication, platform-object classification, execution-inventory binding and continuity through delivery. This record remains for design history and grants no implementation, provisioning, qualification, or release authority.
 
 ## Why change the boundary?
 
@@ -23,7 +23,7 @@ The [current contract](contracts/configuration-check.md#offline-work-and-bounds)
 - **Fail-closed matrix:** On separately authorized disposable fixtures, demonstrate refusal for missing, mismatched, or stale platform and installation evidence. Include a benign changed startup dependency, an unclassified native object, and a changed backing object or installation identity. Use an independent witness to show render Python did not start on rejected startup cases. Include an actual nonconforming boot or security-content state on a separately authorized, unmanaged Apple silicon Mac; hold other admission conditions valid and verify that the platform check caused the refusal. Test that loss of platform continuity after admission prevents `checked`. Simulations exercise decision logic but do not count as hardware evidence. This draft authorizes no security-policy changes; do not change boot security or managed state on the workstation. If the hardware comparison is unavailable, qualification remains blocked.
 - **End-to-end acceptance:** On the approved profile, verify both entry points with the independently pinned installation. Measure the complete call on cold and warm starts and confirm the deadline includes trust checks, input/EOF, rendering and result delivery. Re-run the routine and owner-maintenance suites and SC-005, including refusal and no-side-effect checks. Keep raw host evidence local. Record the qualified profile and limits separately from the draft and experimental test results.
 
-If accepted, carry the change into FR-008 and SC-005, the [routine contract](contracts/configuration-check.md), and the corresponding render-context data model, plan, T012/T013, and quickstart. Bind independent defensive review and owner validation to the resulting exact spec and task revisions. Implementation and qualification each need separate authorization. If supported pre-start evidence is unavailable, keep the checker experimental rather than substituting weaker evidence.
+The review revision does not establish that supported pre-start evidence exists. Independent defensive review and owner validation must bind the exact spec and tasks. Implementation and hardware qualification each need separate authorization. If evidence remains unavailable, keep the checker experimental.
 
 ## Sources and limits
 

@@ -14,7 +14,7 @@ The shipped schema and exact-byte tests cover retained data and descriptor check
 
 The standalone command and Make target are wired for the [offline experiment](../../docs/rehearsal-configuration-check.md), not qualified for routine release. T012 still needs an independently provisioned trust record and a bootstrap that binds the verified interpreter and startup dependencies to the objects actually loaded. Hashing a Python installation from inside an already running interpreter does not satisfy that requirement. Neither bundle admission nor the experiment proves startup continuity or satisfies SC-005 on a qualified workstation.
 
-The [draft startup-trust amendment](startup-trust-amendment.md) proposes evaluating Apple’s verified OS as the platform trust root without relaxing exact-byte verification for non-platform code. It does not change the active contract or qualify an installation.
+The [startup-trust proposal](startup-trust-amendment.md) is the design record behind this review revision. The [routine contract](contracts/configuration-check.md#trusted-startup-boundary) proposes Apple-verified platform objects plus exact-byte verification for the rest. Supported evidence for pre-start loader/cache selection and continuity through delivery has not been demonstrated. The experiment does not close that gap; no installation is qualified.
 
 ## Use an offline macOS guest for the first native backend
 
