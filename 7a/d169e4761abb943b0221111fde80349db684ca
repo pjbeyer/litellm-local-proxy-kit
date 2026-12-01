@@ -1,0 +1,22 @@
+specs/004-isolated-proxy-rehearsal/contracts/configuration-check.md
+  h_c5be3b3dad7ca8 24
+specs/004-isolated-proxy-rehearsal/data-model.md
+  h_c5be3b3dad7ca8 13,15
+specs/004-isolated-proxy-rehearsal/research.md
+  h_c5be3b3dad7ca8 27
+specs/004-isolated-proxy-rehearsal/spec.md
+  h_c5be3b3dad7ca8 43
+specs/004-isolated-proxy-rehearsal/startup-trust-amendment.md
+  h_c5be3b3dad7ca8 11-12,22,31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "7ad169e4761abb943b0221111fde80349db684ca",
+  "prompts": {},
+  "humans": {
+    "h_c5be3b3dad7ca8": {
+      "author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
