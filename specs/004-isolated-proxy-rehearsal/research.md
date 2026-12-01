@@ -16,6 +16,16 @@ The standalone command and Make target are wired for the [offline experiment](..
 
 The [startup-trust proposal](startup-trust-amendment.md) is the design record behind this review revision. The [routine contract](contracts/configuration-check.md#trusted-startup-boundary) proposes Apple-verified platform objects plus exact-byte verification for the rest. Supported evidence for pre-start loader/cache selection and continuity through delivery has not been demonstrated. The experiment does not close that gap; no installation is qualified.
 
+## T012 pre-start evidence probe — unprivileged host reads (2026-11-30)
+
+Read-only, non-sudo probes on the development workstation (Mac16,7, macOS 27.2.1 build 26B131, arm64) to test whether the routine lane can establish the platform profile with supported evidence:
+
+- Established: SIP enabled; root volume is a sealed, read-only APFS snapshot; FileVault on; the process is native arm64 (`sysctl.proc_translated` = 0, `platform.machine()` = arm64). `/usr/lib/dyld` is an Apple-platform-signed universal binary with a stable SHA-256. XProtect content under `/Library/Apple/.../XProtect.bundle` reports revision 5377. The OS shared cache lives under `/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/` as 13 slice files (~1.3 GiB total).
+- Not established: The Preboot volume hosting the cryptexes is not sealed or read-only; cryptex artifact verification therefore depends on cryptographic verification the routine lane cannot perform without elevated trust-cache tooling (none is installed). `bputil` and the secure-boot policy read require root. `ioreg` exposes no clean secure-boot level to an unprivileged caller. No supported, unprivileged mechanism identifies which cache slice the loader actually selected before Python starts, or binds it to the running OS build.
+- Timing: hashing one 124.7 MiB cache slice took ~0.4 s; hashing the full cache set would take roughly 4–5 s by itself, inside a 10-second whole-invocation budget that also covers dispatch, parsing, two renders and delivery. Byte-hashing the cache is infeasible within the bound; profile-based identity verification would be required instead — but the selection-binding evidence above is the missing prerequisite.
+
+**Conclusion:** The T012 stop condition holds for the routine lane as scoped. Pre-start loader/cache selection evidence and continuity through delivery cannot be established with supported unprivileged host evidence on this host. The checker stays experimental; both entry points remain unqualified. Changing this would require either an owner-approved contract change (platform trust root declaration, per the security-review note) or an elevated, separately authorized qualification procedure — not a weakening of the routine contract.
+
 ## Use an offline macOS guest for the first native backend
 
 **Decision:** Plan one Apple Silicon macOS VM with zero network devices, no shared folders, no host sockets or credential/share integration, and a local fixture dependency set. Attach a read-only input image and separate disposable guest state. A narrowly scoped virtual serial result channel carries a closed record, never executable requests.
