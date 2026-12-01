@@ -1,0 +1,84 @@
+specs/003-restart-controller/tasks.md
+  s_04d4d06d4888d8::t_0280c8e56e1ac4 27
+  s_48f1fba7f947ff::t_c61a44d288baa3 15,17
+  s_04d4d06d4888d8::t_9ad90f8b0647d8 28
+  s_48f1fba7f947ff::t_94abb859f2d968 16,18-26,29-32,37-42
+specs/003-restart-controller/analysis.md
+  s_48f1fba7f947ff::t_9564af1c2772f1 37-42
+specs/003-restart-controller/quickstart.md
+  s_48f1fba7f947ff::t_4ce7296ac6ab20 10-13,15
+  s_48f1fba7f947ff::t_17a8b844f06046 14
+specs/003-restart-controller/spec.md
+  s_6679a7002008c8::t_461f6e00ecce6e 25-28
+  s_22d63dccfd328f::t_13ed4296407c3e 61
+  s_526dc27fe72d5f::t_0fcb1e0aed368a 45-47
+  s_04d4d06d4888d8::t_dc65d04e6ffdbe 5
+  s_5c33899a17aeb6::t_8269535df26d1a 35,56,64-65,69
+specs/003-restart-controller/checklists/requirements.md
+  s_526dc27fe72d5f::t_d2a7534c4fb0c6 10-16
+  s_04d4d06d4888d8::t_1dff0c2f7a8c4d 17
+specs/003-restart-controller/research.md
+  s_48f1fba7f947ff::t_dbd679967a8793 7-12
+specs/003-restart-controller/data-model.md
+  s_48f1fba7f947ff::t_e7a611abf3266c 11-22
+specs/003-restart-controller/plan.md
+  s_04d4d06d4888d8::t_3b76c4da6d6d33 74
+  s_04d4d06d4888d8::t_035d0190a94588 86
+  s_48f1fba7f947ff::t_a7610e928e77f9 54-73,75-85,87-89,92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "0d6fad2a5831ca428c05a037c467ad7d21af95b0",
+  "prompts": {},
+  "sessions": {
+    "s_04d4d06d4888d8": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261130_211006_5b292c",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_22d63dccfd328f": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_182007_6eba41",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_48f1fba7f947ff": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261130_210209_6656cc",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_526dc27fe72d5f": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_182311_01849a",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_5c33899a17aeb6": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261130_211337_dbb536",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_6679a7002008c8": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_181800_1034c8",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
