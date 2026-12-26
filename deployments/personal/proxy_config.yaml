@@ -5,6 +5,9 @@
 # Never enable paid billing on those accounts without revisiting this policy.
 
 model_list:
+  # 'local' is identified by its ENDPOINT (api_base 127.0.0.1), not a hardcoded model
+  # name — so any local model (one or many) is treated as "local", and updating the
+  # model below needs no callback change. Add more local models as extra entries/aliases.
   - model_name: local
     litellm_params:
       model: openai/gemma-4-12b-coder-fable5-composer2.5-4bit

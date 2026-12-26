@@ -62,6 +62,24 @@ class PolicyTests(unittest.IsolatedAsyncioTestCase):
         with self.assertRaises(FakeBadRequest) as ctx:
             await self.call(cb.LOCAL_MODEL, tools=[{"type":"function","function":{"name":"pilot_echo"}}])
         self.assertIn("function tools are disabled", str(ctx.exception))
+    async def test_local_any_model_on_local_endpoint(self):
+        # Local deployment with a model OTHER than LOCAL_MODEL, on a local api_base:
+        # identified as "local" by its endpoint (no model-name hardcoding).
+        r = await self.call("openai/unsloth/Qwen4-35B-A3B-GGUF:UD-Q2_K_XL", api_base="http://127.0.0.1:8001/v1", max_tokens=131072, reasoning_effort="high", extra_body={"thinking_budget":5000})
+        self.assertEqual(r["max_tokens"], 8192)
+        self.assertNotIn("reasoning_effort", r)
+        self.assertNotIn("thinking_budget", r["extra_body"])
+    async def test_multiple_local_models_both_local(self):
+        for model, base in (
+            ("openai/gemma-4-12b-coder-fable5-composer2.5-4bit", "http://127.0.0.1:8000/v1"),
+            ("openai/unsloth/Qwen4-35B-A3B-GGUF:UD-Q2_K_XL", "http://127.0.0.1:8001/v1"),
+        ):
+            r = await self.call(model, api_base=base, max_tokens=131072)
+            self.assertEqual(r["max_tokens"], 8192)  # both treated as local
+    async def test_auto_free_router_alias_passes(self):
+        # 'auto-free' is the router; it must be passed through, not refused.
+        r = await self.call("auto-free")
+        self.assertIsNotNone(r)
     async def test_openrouter_zero_price_policy(self):
         r = await self.call("openrouter/openrouter/free", temperature=.3, extra_body={"provider":{"max_price":{"prompt":10}}, "thinking_budget":55})
         self.assertEqual(r["extra_body"]["provider"]["max_price"], {"prompt":0,"completion":0,"request":0})

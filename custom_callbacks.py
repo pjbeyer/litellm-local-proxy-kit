@@ -23,25 +23,55 @@ from zoneinfo import ZoneInfo
 
 import litellm
 from litellm.integrations.custom_logger import CustomLogger
+from urllib.parse import urlparse
 
 for _hook in ("async_pre_call_deployment_hook", "async_post_call_failure_deployment_hook"):
     if not hasattr(CustomLogger, _hook):
         raise RuntimeError("Installed LiteLLM lacks " + _hook + "; run preflight.py before activating this kit")
 
 LOG = logging.getLogger("auto_free")
-LOCAL_MODEL = "gemma-4-12b-coder-fable5-composer2.5-4bit"
+LOCAL_MODEL = "gemma-4-12b-coder-fable5-composer2.5-4bit"  # fallback for api_base-less local
 GEMINI_MODELS = frozenset(f"gemini-3.{n}-flash" for n in (5, 6, 7, 8))
 REASONING_KEYS = ("reasoning", "reasoning_effort", "thinking", "thinking_budget", "thinking_config", "thinking_level", "include_thoughts")
 
+# Router deployment aliases / internal model names. The caller returns data for these
+# (lets the router route to a real deployment) instead of applying the free-only policy.
+ROUTER_MODELS = frozenset(("auto-free", "auto_router/complexity_router", "complexity_router"))
+
+
+def _is_local_endpoint(base):
+    """True if the api_base points at a local server (127.0.0.1/localhost/0.0.0.0/::1).
+
+    Identifying local deployments by their endpoint — not a hardcoded model name — means
+    any local model (one or many) is recognized as "local", and updating the model in
+    the proxy config needs no callback change.
+    """
+    if not base:
+        return False
+    try:
+        host = urlparse(base if "://" in base else "http://" + base).hostname or ""
+    except Exception:
+        return False
+    return host in ("127.0.0.1", "localhost", "0.0.0.0", "::1")
+
 
 def identify(data):
-    """Accept raw and provider-prefixed forms; never identify by client alias."""
+    """Accept raw and provider-prefixed forms; never identify by client alias.
+
+    Local deployments are identified by their LOCAL endpoint (127.0.0.1/localhost),
+    not by a hardcoded model name — so any local model (one or many) is supported,
+    and updating the model in the proxy config needs no callback change.
+    """
     params = data.get("litellm_params") or {}
     m = str(data.get("model") or params.get("model") or "")
     p = str(data.get("custom_llm_provider") or params.get("custom_llm_provider") or "")
     base = str(data.get("api_base") or params.get("api_base") or "")
+    if _is_local_endpoint(base):
+        return "local", m  # any model on a local endpoint is "local"
+    if m in ROUTER_MODELS:
+        return None, m  # router: caller returns data and lets the router route
     if m in (LOCAL_MODEL, "openai/" + LOCAL_MODEL):
-        return "local", LOCAL_MODEL
+        return "local", LOCAL_MODEL  # fallback for api_base-less local
     if m in ("openrouter/openrouter/free", "openrouter/free"):
         return "openrouter", "openrouter/free"
     if m in ("openai/@cf/openai/gpt-oss-120b", "@cf/openai/gpt-oss-120b"):
@@ -227,7 +257,7 @@ class ProxyModifierHook(CustomLogger):
         data = dict(kwargs)
         provider, model = identify(data)
         if provider is None:
-            if model in ("auto_router/complexity_router", "complexity_router"):
+            if model in ROUTER_MODELS:
                 return data
             raise litellm.BadRequestError(message="Unrecognized deployment; free-only policy refused the request", model=model, llm_provider="auto-free")
         if provider != "local":
