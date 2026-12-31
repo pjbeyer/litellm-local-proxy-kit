@@ -1,0 +1,87 @@
+specs/README.md
+  s_5ead0d2abf7afa::t_7b8356cda8af54 5-6
+specs/001-proxy-lifecycle-guard-plugin/research.md
+  s_5ead0d2abf7afa::t_19447e773fa22b 64
+  s_5ead0d2abf7afa::t_1c12ccb30d717c 65-66
+  s_5ead0d2abf7afa::t_d3ee7b8d531124 61-63
+  s_5ead0d2abf7afa::t_e9c830b119da05 67-69
+  s_ff3677362bb4fa::t_1346df432b2b74 1-60,70-136
+specs/001-proxy-lifecycle-guard-plugin/data-model.md
+  s_5ead0d2abf7afa::t_e31f576660ccfe 87-88
+  s_5ead0d2abf7afa::t_3fb844a42d4a97 89-91
+  s_5ead0d2abf7afa::t_767c34215bb1c8 84-86
+  s_5ead0d2abf7afa::t_ef20c6c9c1b7f5 92-94
+  s_ff3677362bb4fa::t_a7da3c568b8b93 1-83,95-101
+specs/001-proxy-lifecycle-guard-plugin/analysis.md
+  s_5ead0d2abf7afa::t_51523814a60701 1-10
+specs/001-proxy-lifecycle-guard-plugin/checklists/requirements.md
+  s_405315c37765b1::t_a70d45322e1983 1-52
+specs/001-proxy-lifecycle-guard-plugin/contracts/decision-sink.md
+  s_405315c37765b1::t_f671abe879248a 1-3
+specs/001-proxy-lifecycle-guard-plugin/contracts/hook-contract.md
+  s_405315c37765b1::t_3cb172a9163131 1-70
+specs/001-proxy-lifecycle-guard-plugin/contracts/policy-schema.json
+  s_405315c37765b1::t_1fe57d88b3a1e9 1-90
+specs/001-proxy-lifecycle-guard-plugin/plan.md
+  s_5ead0d2abf7afa::t_b210b1797df124 1-127
+specs/001-proxy-lifecycle-guard-plugin/quickstart.md
+  s_405315c37765b1::t_de904531d5346d 1-6
+specs/001-proxy-lifecycle-guard-plugin/spec.md
+  s_405315c37765b1::t_e806f314370fda 1-647
+specs/001-proxy-lifecycle-guard-plugin/tasks.md
+  s_405315c37765b1::t_4dc2eb4fe226df 1-170
+specs/002-hermes-eval-attribution/analysis.md
+  s_5ead0d2abf7afa::t_22613a72ba27b0 1-33
+specs/002-hermes-eval-attribution/checklists/attribution.md
+  s_405315c37765b1::t_1332ecb1c193f8 1-26
+specs/002-hermes-eval-attribution/checklists/requirements.md
+  s_405315c37765b1::t_a81a21501f1768 1-27
+specs/002-hermes-eval-attribution/clarifications.md
+  s_405315c37765b1::t_1fc8edecbae67b 1-14
+specs/002-hermes-eval-attribution/contracts/attribution.md
+  s_405315c37765b1::t_144f31ac49772a 1-27
+specs/002-hermes-eval-attribution/data-model.md
+  s_405315c37765b1::t_059b72cd83ff5b 1-24
+specs/002-hermes-eval-attribution/plan.md
+  s_5ead0d2abf7afa::t_6dc06ea9a8c89c 1-45
+specs/002-hermes-eval-attribution/quickstart.md
+  s_405315c37765b1::t_6f23514d5889e3 1-32
+specs/002-hermes-eval-attribution/research.md
+  s_405315c37765b1::t_b0d20422953b37 1-40
+specs/002-hermes-eval-attribution/spec.md
+  s_405315c37765b1::t_0d04a2a86ec465 1-123
+specs/002-hermes-eval-attribution/tasks.md
+  s_405315c37765b1::t_b205eeb6d8cdba 1-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "2e729b122c2fe0057a8eed21121ef2bedafaefb9",
+  "prompts": {},
+  "sessions": {
+    "s_405315c37765b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21854-c15e-7f92-a6ae-91360144933f",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_5ead0d2abf7afa": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261126_103535_8e864b",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_ff3677362bb4fa": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261126_143303_277312",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
