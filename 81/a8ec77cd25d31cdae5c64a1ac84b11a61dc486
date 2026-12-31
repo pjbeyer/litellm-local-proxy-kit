@@ -1,0 +1,29 @@
+integrations/hermes/proxy-lifecycle-guard/README.md
+  s_11b0beff4460ce::t_a4bb735f6e1b0f 18
+  s_f8533e150a490e::t_6157687dda8f68 10-17,20-37
+  s_11b0beff4460ce::t_af07e12a792280 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "81a8ec77cd25d31cdae5c64a1ac84b11a61dc486",
+  "prompts": {},
+  "sessions": {
+    "s_11b0beff4460ce": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_102942_799712",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_f8533e150a490e": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_100412_c4a108",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
