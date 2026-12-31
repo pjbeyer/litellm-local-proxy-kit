@@ -1,0 +1,353 @@
+specs/001-proxy-lifecycle-guard-plugin/tasks.md
+  s_11b0beff4460ce::t_edbf3612d86e83 1-3
+  s_11b0beff4460ce::t_4758c19c5fff69 168
+  s_11b0beff4460ce::t_6bfc3e53b6db29 157-159
+  s_364c912c65c52b::t_897d043957b402 93-97
+  s_11b0beff4460ce::t_6d952ca4ba7786 98-101
+  s_11b0beff4460ce::t_f9462c41631dd9 102-104,154-156
+  s_11b0beff4460ce::t_30bad42c992a11 160-162,165-167
+  s_11b0beff4460ce::t_150b546c15e8c0 169-170
+  s_a47cd3f69b8622::t_df238df3b2db01 4-92,105-153,163-164
+specs/001-proxy-lifecycle-guard-plugin/contracts/decision-sink.md
+  s_364c912c65c52b::t_c9a6c90dba79b5 1-3
+specs/001-proxy-lifecycle-guard-plugin/quickstart.md
+  s_364c912c65c52b::t_e88f77daa6ae9a 1-6
+specs/001-proxy-lifecycle-guard-plugin/plan.md
+  s_11b0beff4460ce::t_f4e0cbccec921e 3
+  s_11b0beff4460ce::t_40321112e51155 119
+  s_11b0beff4460ce::t_c0f5dd1c8f9680 94-96
+  s_364c912c65c52b::t_9ef163b1f31446 4-5
+  s_11b0beff4460ce::t_0c88d9feec9c02 74
+  s_11b0beff4460ce::t_eb978cc8cb1573 1-2
+  s_11b0beff4460ce::t_fb6794595803d2 75-77,91-93
+  s_11b0beff4460ce::t_ac00b9cc164f5e 97-99,116-118
+  s_11b0beff4460ce::t_ec6e9009d028b7 120-122
+  s_f0ee9eb48ce45a::t_d2acab5d6cc094 6-73,78-90,100-115,123-127
+specs/002-hermes-eval-attribution/tasks.md
+  s_11b0beff4460ce::t_494bb8d5dadd7b 7
+  s_11b0beff4460ce::t_1248fe626632eb 4-6
+  s_11b0beff4460ce::t_25681f6476cab5 8-10
+specs/001-proxy-lifecycle-guard-plugin/data-model.md
+  s_11b0beff4460ce::t_73cd07e6e02b6d 53
+  s_11b0beff4460ce::t_efb1a5a3eac965 50-52
+  s_11b0beff4460ce::t_3e3e5ab30a0a6a 54-56
+specs/README.md
+  s_11b0beff4460ce::t_f6d866009a3df2 7
+  s_364c912c65c52b::t_6ed48fbf32b29c 1-6,8-12,15-17,19-26
+  s_11b0beff4460ce::t_505e6750b5c182 14
+  s_11b0beff4460ce::t_fd55b31b1f0af9 13
+  s_364c912c65c52b::t_551fe86fe9c6ca 18
+specs/001-proxy-lifecycle-guard-plugin/spec.md
+  s_364c912c65c52b::t_5d825a08ea5a58 10-13
+  s_364c912c65c52b::t_acc84cf72f6d4d 534
+  s_364c912c65c52b::t_05938abfd38ef1 313-433
+  s_364c912c65c52b::t_01624d1f21983e 34
+  s_364c912c65c52b::t_0c99ce49ec36b5 36,466
+  s_364c912c65c52b::t_39d709593ada3d 7-9
+  s_364c912c65c52b::t_cfa025991364a6 14-16,31-33
+  s_364c912c65c52b::t_6bb918b6d78e9b 35
+  s_364c912c65c52b::t_105d582f65e31d 37-39,310-312
+  s_364c912c65c52b::t_75b9579ad4097b 434-436,463-465
+  s_364c912c65c52b::t_07578cb05af9a8 467-469,531-533
+  s_364c912c65c52b::t_65ba05107c65f8 535-537
+  s_364c912c65c52b::t_4bcf41f5fb08b3 1-6,17-30,40-309,437-462,470-530,538-647
+.specify/.gitignore
+  s_364c912c65c52b::t_03b2a9aa770fee 10-12
+  s_364c912c65c52b::t_586891fb79ad26 7-9
+specs/002-hermes-eval-attribution/analysis.md
+  s_11b0beff4460ce::t_d8ac6a3211b75c 5-7
+  s_11b0beff4460ce::t_f79cf9c16d0b2c 2-4
+  s_11b0beff4460ce::t_26906a2000fdde 8-10
+  s_a47cd3f69b8622::t_7f02123cae6cd9 1,11-33
+.specify/extensions.yml
+  s_364c912c65c52b::t_45075568b09eff 9-17,21,23,26,30,32,35,38,40,44,48-50,53,57,59,63,67,69,72,75,77,80
+  s_364c912c65c52b::t_a47e4a7b0f07ca 6-8
+  s_364c912c65c52b::t_6eeb2443726135 18-20
+  s_364c912c65c52b::t_f2acedf1211def 22
+  s_364c912c65c52b::t_9a05572e873f99 24-25
+  s_364c912c65c52b::t_62bcbcd6d8a4e9 27-29
+  s_364c912c65c52b::t_8a1b1d3a501050 31
+  s_364c912c65c52b::t_0016b0f5974b4f 33-34
+  s_364c912c65c52b::t_20b46374fe4708 36-37
+  s_364c912c65c52b::t_d8226dfcfeb629 39
+  s_364c912c65c52b::t_a947c11d370b26 41-43
+  s_364c912c65c52b::t_6b585beb41de0f 45-47
+  s_364c912c65c52b::t_ff6d7ae944fb36 51-52
+  s_364c912c65c52b::t_f9dc60ea28b762 54-56
+  s_364c912c65c52b::t_da334cee1fbba9 58
+  s_364c912c65c52b::t_8629950b1f6c9a 60-62
+  s_364c912c65c52b::t_8a06192a31281e 64-66
+  s_364c912c65c52b::t_d7f12e75356dce 68
+  s_364c912c65c52b::t_2d7f0b74d1692e 70-71
+  s_364c912c65c52b::t_a7a6a5212f3a8d 73-74
+  s_364c912c65c52b::t_cb1469f92adad4 76
+  s_364c912c65c52b::t_fdc8dc6eff5f3b 78-79
+  s_364c912c65c52b::t_8a21639068f4b9 1-5
+specs/001-proxy-lifecycle-guard-plugin/analysis.md
+  s_11b0beff4460ce::t_ed265e5fde861a 3
+  s_11b0beff4460ce::t_ea1580b351a088 1-2,4-10
+specs/001-proxy-lifecycle-guard-plugin/checklists/requirements.md
+  s_11b0beff4460ce::t_86503a98f0cf77 34
+  s_11b0beff4460ce::t_d7c7ea24882fdb 31-33
+  s_11b0beff4460ce::t_fd65586c488b16 35-37
+  s_f0ee9eb48ce45a::t_ee8835f0490650 1-30,38-52
+.specify/extensions/red-team/extension.yml
+  s_364c912c65c52b::t_7a0cb865fd8de0 33-41
+  s_364c912c65c52b::t_a96fc412e19f1a 30-32
+  s_364c912c65c52b::t_55673f0d298d69 42-44
+  s_364c912c65c52b::t_a1698e1af8692a 1-29,45-56
+specs/002-hermes-eval-attribution/plan.md
+  s_11b0beff4460ce::t_7a29ec17692e3c 43
+  s_11b0beff4460ce::t_083a6c7b04cc96 18-30
+  s_11b0beff4460ce::t_61b7646945f8c4 15-17
+  s_11b0beff4460ce::t_a368d50c2d0051 31-33,40-42
+  s_11b0beff4460ce::t_b71bfc2df223c8 44-46
+.specify/extensions/.registry
+  s_a47cd3f69b8622::t_a4ad0025a0c6a5 1-76
+.specify/extensions/red-team/.gitignore
+  s_a47cd3f69b8622::t_4ebcf5e81d0c35 1-16
+.specify/extensions/red-team/CHANGELOG.md
+  s_a47cd3f69b8622::t_9b2973f94b00bd 1-65
+.specify/extensions/red-team/LICENSE
+  s_a47cd3f69b8622::t_935d78a5b6f002 1-21
+.specify/extensions/red-team/README.md
+  s_a47cd3f69b8622::t_360489cb2da49c 1-203
+.specify/extensions/red-team/commands/red-team-gate.md
+  s_a47cd3f69b8622::t_73b486bdd2d11b 1-216
+.specify/extensions/red-team/commands/red-team.md
+  s_a47cd3f69b8622::t_762372b695efad 1-292
+.specify/extensions/red-team/config-template.yml
+  s_a47cd3f69b8622::t_980328fa56e95a 1-102
+.specify/extensions/red-team/red-team-lenses.yml
+  s_a47cd3f69b8622::t_2daca86ba09f8d 1-59
+.specify/extensions/security-review/.gitignore
+  s_a47cd3f69b8622::t_9fcc4fa2f22799 1-95
+.specify/extensions/security-review/CHANGELOG.md
+  s_a47cd3f69b8622::t_9df4e0d02c7f40 1-34
+.specify/extensions/security-review/CONTRIBUTING.md
+  s_a47cd3f69b8622::t_303c24cfdb07bc 1-52
+.specify/extensions/security-review/LICENSE
+  s_a47cd3f69b8622::t_84131a2e80f37c 1-21
+.specify/extensions/security-review/README.md
+  s_a47cd3f69b8622::t_639f85a2ac279a 1-638
+.specify/extensions/security-review/commands/init.md
+  s_a47cd3f69b8622::t_7a85525ce41edb 1-102
+.specify/extensions/security-review/commands/security-review-apply.md
+  s_a47cd3f69b8622::t_9b6d9e89ae2d45 1-167
+.specify/extensions/security-review/commands/security-review-branch.md
+  s_a47cd3f69b8622::t_d2c38a5e41a047 1-207
+.specify/extensions/security-review/commands/security-review-export.md
+  s_a47cd3f69b8622::t_6dcef00481fd1c 1-200
+.specify/extensions/security-review/commands/security-review-followup.md
+  s_a47cd3f69b8622::t_e2375bb5a9bcca 1-247
+.specify/extensions/security-review/commands/security-review-plan.md
+  s_a47cd3f69b8622::t_7a872684bb4cfc 1-198
+.specify/extensions/security-review/commands/security-review-staged.md
+  s_a47cd3f69b8622::t_b644dee81ef219 1-203
+.specify/extensions/security-review/commands/security-review-tasks.md
+  s_a47cd3f69b8622::t_c3f08bd7f0998b 1-199
+.specify/extensions/security-review/commands/security-review.md
+  s_a47cd3f69b8622::t_101304c23451f1 1-801
+.specify/extensions/security-review/config-template.yml
+  s_a47cd3f69b8622::t_b8e7926679fa80 1-317
+.specify/extensions/security-review/extension.yml
+  s_a47cd3f69b8622::t_c0d02d4b5a7167 1-62
+.specify/extensions/security-review/scripts/bash/detect-changed-files.sh
+  s_a47cd3f69b8622::t_ea7f3fd1bd68c6 1-243
+.specify/extensions/security-review/scripts/powershell/detect-changed-files.ps1
+  s_a47cd3f69b8622::t_5f2a9850ef6862 1-228
+.specify/extensions/security-review/scripts/test-install.sh
+  s_a47cd3f69b8622::t_807b5faa62e22b 1-114
+.specify/extensions/security-review/scripts/update-document-headers.sh
+  s_a47cd3f69b8622::t_76784d6646ba59 1-213
+.specify/extensions/spec-validate/.gitignore
+  s_a47cd3f69b8622::t_476acc267eb9a5 1-2
+.specify/extensions/spec-validate/CHANGELOG.md
+  s_a47cd3f69b8622::t_375c3b126d286f 1-33
+.specify/extensions/spec-validate/LICENSE
+  s_a47cd3f69b8622::t_2831678106636c 1-21
+.specify/extensions/spec-validate/README.md
+  s_a47cd3f69b8622::t_a5a5c21460da32 1-142
+.specify/extensions/spec-validate/commands/analytics.md
+  s_a47cd3f69b8622::t_6c1d229e0b9de5 1-83
+.specify/extensions/spec-validate/commands/gate.md
+  s_a47cd3f69b8622::t_a7e85269f104e4 1-64
+.specify/extensions/spec-validate/commands/review.md
+  s_a47cd3f69b8622::t_9ca8a13e570e56 1-87
+.specify/extensions/spec-validate/commands/status.md
+  s_a47cd3f69b8622::t_0361fb205bdb87 1-46
+.specify/extensions/spec-validate/commands/validate-tasks.md
+  s_a47cd3f69b8622::t_9af7c14ccdd6e9 1-50
+.specify/extensions/spec-validate/commands/validate.md
+  s_a47cd3f69b8622::t_16e1bb756b7f39 1-119
+.specify/extensions/spec-validate/config-template.yml
+  s_a47cd3f69b8622::t_eae1b10b079d92 1-36
+.specify/extensions/spec-validate/extension.yml
+  s_a47cd3f69b8622::t_c7ffde5f9e4171 1-63
+.specify/extensions/spec-validate/scripts/bash/check-gate.sh
+  s_a47cd3f69b8622::t_a36450e2131ae2 1-258
+.specify/extensions/spec-validate/scripts/bash/compute-hash.sh
+  s_a47cd3f69b8622::t_6d97de34af0c13 1-36
+.specify/extensions/spec-validate/scripts/bash/read-approval-state.sh
+  s_a47cd3f69b8622::t_2551d79211becd 1-72
+.specify/extensions/spec-validate/scripts/bash/write-approval-state.sh
+  s_a47cd3f69b8622::t_9abe73716f3b4e 1-60
+.specify/extensions/spec-validate/scripts/powershell/check-gate.ps1
+  s_a47cd3f69b8622::t_023efb3dd57c10 1-102
+.specify/extensions/spec-validate/scripts/powershell/compute-hash.ps1
+  s_a47cd3f69b8622::t_a33f5d13b2fe77 1-26
+.specify/extensions/spec-validate/scripts/powershell/read-approval-state.ps1
+  s_a47cd3f69b8622::t_45aa50ee36c745 1-58
+.specify/extensions/spec-validate/scripts/powershell/write-approval-state.ps1
+  s_a47cd3f69b8622::t_4ed8c04ae72d4e 1-49
+.specify/extensions/spec-validate/spec-validate-config.yml
+  s_a47cd3f69b8622::t_16527095767f19 1-36
+.specify/extensions/spec-validate/templates/approval-summary.md
+  s_a47cd3f69b8622::t_eceade075bac64 1-30
+.specify/extensions/spec-validate/templates/distractor-patterns.yml
+  s_a47cd3f69b8622::t_637f913ffdc4dd 1-35
+.specify/extensions/verify-tasks/.gitignore
+  s_a47cd3f69b8622::t_cd8ef299fc7252 1-16
+.specify/extensions/verify-tasks/.markdownlint.json
+  s_a47cd3f69b8622::t_20ec3df09a0e31 1-5
+.specify/extensions/verify-tasks/.specifyignore
+  s_a47cd3f69b8622::t_367e34062bb280 1-23
+.specify/extensions/verify-tasks/CHANGELOG.md
+  s_a47cd3f69b8622::t_f3156297581f5e 1-40
+.specify/extensions/verify-tasks/LICENSE
+  s_a47cd3f69b8622::t_0da3f71d433af3 1-21
+.specify/extensions/verify-tasks/README.md
+  s_a47cd3f69b8622::t_e8360c032d4b50 1-234
+.specify/extensions/verify-tasks/commands/speckit.verify-tasks.md
+  s_a47cd3f69b8622::t_226e5518592a83 1-221
+.specify/extensions/verify-tasks/extension.yml
+  s_a47cd3f69b8622::t_7cc8790c825ddf 1-40
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/checklists/requirements.md
+  s_a47cd3f69b8622::t_662319c677eb23 1-36
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/contracts/command-interface.md
+  s_a47cd3f69b8622::t_f4546b4c7b3214 1-171
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/data-model.md
+  s_a47cd3f69b8622::t_4280a712667e7b 1-152
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/plan.md
+  s_a47cd3f69b8622::t_823126d6aa620b 1-100
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/quickstart.md
+  s_a47cd3f69b8622::t_4223e180eb9d82 1-125
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/research.md
+  s_a47cd3f69b8622::t_f2d95f3534d4cf 1-157
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/spec.md
+  s_a47cd3f69b8622::t_3507945517a84f 1-201
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/tasks.md
+  s_a47cd3f69b8622::t_c0696ad50480e7 1-223
+.specify/init-options.json
+  s_a47cd3f69b8622::t_d62ebf3e04d064 1-9
+.specify/integration.json
+  s_a47cd3f69b8622::t_b04c27506fcea4 1-15
+.specify/integrations/hermes.manifest.json
+  s_a47cd3f69b8622::t_53da13db51211a 1-6
+.specify/integrations/speckit.manifest.json
+  s_a47cd3f69b8622::t_c6a06d3bfebbee 1-19
+.specify/memory/constitution.md
+  s_a47cd3f69b8622::t_102b1345952829 1-119
+.specify/presets/.registry
+  s_a47cd3f69b8622::t_f312da2d033a0a 1-23
+.specify/presets/explicit-task-dependencies/CHANGELOG.md
+  s_a47cd3f69b8622::t_d2f3c41539990c 1-10
+.specify/presets/explicit-task-dependencies/LICENSE
+  s_a47cd3f69b8622::t_aa6221ea025d66 1-21
+.specify/presets/explicit-task-dependencies/README.md
+  s_a47cd3f69b8622::t_bae622885ceac9 1-39
+.specify/presets/explicit-task-dependencies/commands/speckit.tasks.md
+  s_a47cd3f69b8622::t_a8b9b57c483ddf 1-205
+.specify/presets/explicit-task-dependencies/preset.yml
+  s_a47cd3f69b8622::t_8efb525eba7765 1-33
+.specify/presets/explicit-task-dependencies/templates/tasks-template.md
+  s_a47cd3f69b8622::t_03b4501d92dd3e 1-291
+.specify/scripts/bash/check-prerequisites.sh
+  s_a47cd3f69b8622::t_f6bc23690de914 1-243
+.specify/scripts/bash/common.sh
+  s_a47cd3f69b8622::t_ce04aafeec182b 1-926
+.specify/scripts/bash/create-new-feature.sh
+  s_a47cd3f69b8622::t_de13eb831c95fd 1-420
+.specify/scripts/bash/resolve-template.sh
+  s_a47cd3f69b8622::t_649b9fd3e98533 1-57
+.specify/scripts/bash/setup-plan.sh
+  s_a47cd3f69b8622::t_4322c641b4d906 1-85
+.specify/scripts/bash/setup-tasks.sh
+  s_a47cd3f69b8622::t_4b1b8f1a3c085a 1-94
+.specify/templates/checklist-template.md
+  s_a47cd3f69b8622::t_f3caf1ac408cd2 1-45
+.specify/templates/constitution-template.md
+  s_a47cd3f69b8622::t_a1fa994aea260d 1-50
+.specify/templates/plan-template.md
+  s_a47cd3f69b8622::t_51c71b1589acd0 1-113
+.specify/templates/spec-template.md
+  s_a47cd3f69b8622::t_37b176958d5e6a 1-131
+.specify/templates/tasks-template.md
+  s_a47cd3f69b8622::t_1f13a810249b81 1-252
+.specify/workflows/speckit/workflow.yml
+  s_a47cd3f69b8622::t_3ca8e1a50e369a 1-74
+.specify/workflows/workflow-registry.json
+  s_a47cd3f69b8622::t_5f2bf7dd48883e 1-13
+specs/001-proxy-lifecycle-guard-plugin/contracts/hook-contract.md
+  s_a47cd3f69b8622::t_63144ce9aa71ed 1-70
+specs/001-proxy-lifecycle-guard-plugin/contracts/policy-schema.json
+  s_a47cd3f69b8622::t_1ee5a04461f7c6 1-90
+specs/001-proxy-lifecycle-guard-plugin/research.md
+  s_a47cd3f69b8622::t_8843bd6dc07753 1-135
+specs/002-hermes-eval-attribution/checklists/attribution.md
+  s_a47cd3f69b8622::t_fad450391d3c9a 1-26
+specs/002-hermes-eval-attribution/checklists/requirements.md
+  s_a47cd3f69b8622::t_dd96575c445f42 1-27
+specs/002-hermes-eval-attribution/clarifications.md
+  s_a47cd3f69b8622::t_fee7e811d530ed 1-14
+specs/002-hermes-eval-attribution/contracts/attribution.md
+  s_a47cd3f69b8622::t_b5f965cb2a78a7 1-27
+specs/002-hermes-eval-attribution/data-model.md
+  s_a47cd3f69b8622::t_1d40adff093af0 1-24
+specs/002-hermes-eval-attribution/quickstart.md
+  s_a47cd3f69b8622::t_807032e3b56ff0 1-32
+specs/002-hermes-eval-attribution/research.md
+  s_a47cd3f69b8622::t_d60b908251c822 1-40
+specs/002-hermes-eval-attribution/spec.md
+  s_a47cd3f69b8622::t_a20f026c833040 1-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "ef0a86220fcf99afd43e39394f2f07fe90f6cbec",
+  "prompts": {},
+  "sessions": {
+    "s_11b0beff4460ce": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_102942_799712",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_364c912c65c52b": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_101139_a32304",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_a47cd3f69b8622": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_100806_bbc0c9",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_f0ee9eb48ce45a": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_105343_e6b3b4",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
