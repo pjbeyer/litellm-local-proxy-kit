@@ -1,0 +1,19 @@
+specs/guard-decision-sink-v2/spec.md
+  s_0c95ae9a1c7c6a::t_555f5ed4afca8a 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "8563052c3404ee8bf2a1bd46330965ffde6276b6",
+  "prompts": {},
+  "sessions": {
+    "s_0c95ae9a1c7c6a": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_190359_aea2ec",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
