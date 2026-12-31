@@ -1,0 +1,107 @@
+specs/001-proxy-lifecycle-guard-plugin/evidence/t015-review-findings.json
+  s_54dbe5e5aee425::t_065fcf353a59b6 1-23
+specs/001-proxy-lifecycle-guard-plugin/evidence/t014-candidate-reconciliation.json
+  s_34b59d9882d32e::t_4edab0a14e6bc4 34-35,38-39
+  s_34b59d9882d32e::t_73ea11f851b677 12
+  s_54dbe5e5aee425::t_28778981948749 3
+  s_34b59d9882d32e::t_765613840617df 1-2,4-7,9-11,13-29,32-33,40-43,45
+  s_34b59d9882d32e::t_08f75acf4cec86 8
+  s_54dbe5e5aee425::t_52c2d9a73bffc2 30-31,36-37
+  s_54dbe5e5aee425::t_e00bd57ba3c440 44
+specs/001-proxy-lifecycle-guard-plugin/evidence/t016-successor-offline.json
+  s_5c33899a17aeb6::t_fa547b17abb1b3 50-52,54-70
+  s_5c33899a17aeb6::t_8075358f427fc8 3
+  s_bf0f776287b919::t_70fc3b35569fdd 31-35,42-47
+  s_bf0f776287b919::t_1f6c184fc6578a 36-41
+  s_bf0f776287b919::t_35678556cb0791 1-2,4-30,48-49,53,71-72
+specs/001-proxy-lifecycle-guard-plugin/evidence/t002-baseline.json
+  s_265a44dce0e531::t_86a39f43ffa42d 1-54
+specs/001-proxy-lifecycle-guard-plugin/evidence/t006-batch-red.json
+  s_023d055ef178a3::t_de31d6f03c9418 1-23
+specs/001-proxy-lifecycle-guard-plugin/evidence/t008-batch-regression.json
+  s_104d2538c719a8::t_7f3eb05e765418 1-37
+specs/001-proxy-lifecycle-guard-plugin/evidence/t013-assignment-regression.json
+  s_0f982870569961::t_83428179077158 1-28
+specs/001-proxy-lifecycle-guard-plugin/evidence/t016-bounded-successor.json
+  s_a1cbe4b11f87d7::t_7d448dbd95fe6a 1-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "c5c75064d1b3e57d57bb18af35bd7908aa7c90a5",
+  "prompts": {},
+  "sessions": {
+    "s_023d055ef178a3": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_105327_486a62",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_0f982870569961": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_154920_862775",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_104d2538c719a8": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_145302_9ac2d7",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_265a44dce0e531": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21d0b-bba9-78a2-899a-4262a0f7baad",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_34b59d9882d32e": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261128_074303_0b5689",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_54dbe5e5aee425": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261128_075500_312d74",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_5c33899a17aeb6": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261130_211337_dbb536",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_a1cbe4b11f87d7": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261201_123750_bf572a",
+        "model": "deepseek-v4.1-flash-1017"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_bf0f776287b919": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261130_054825_3b1555",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}

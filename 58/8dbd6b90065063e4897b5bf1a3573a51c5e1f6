@@ -1,0 +1,14 @@
+integrations/hermes/proxy-lifecycle-guard/README.md
+  h_c5be3b3dad7ca8 179-203,214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "588dbd6b90065063e4897b5bf1a3573a51c5e1f6",
+  "prompts": {},
+  "humans": {
+    "h_c5be3b3dad7ca8": {
+      "author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
