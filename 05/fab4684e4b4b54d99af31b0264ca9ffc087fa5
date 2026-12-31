@@ -1,0 +1,19 @@
+README.md
+  s_5ead0d2abf7afa::t_cc32f32ac56fb5 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "05fab4684e4b4b54d99af31b0264ca9ffc087fa5",
+  "prompts": {},
+  "sessions": {
+    "s_5ead0d2abf7afa": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261126_103535_8e864b",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
