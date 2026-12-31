@@ -1,0 +1,48 @@
+tests/test_speckit_gate.py
+  s_dc1469901ed849::t_9531f0998981e4 133
+  s_dc1469901ed849::t_30b40ffe92d71d 154
+  s_dc1469901ed849::t_fbca81036160fa 144-147
+  s_dc1469901ed849::t_3007f0eb426cdf 64,71,77,82,84,88,90,101,104-111,113
+  s_dc1469901ed849::t_1251c33fa27ad3 20-21,33,35,117-132,134-143,148-153,155-169
+  s_dc1469901ed849::t_bcc8fff0c822b3 17-19
+  s_dc1469901ed849::t_c11629c63d30b6 22-24,30-32
+  s_dc1469901ed849::t_e27eb11e9cb3b8 34
+  s_dc1469901ed849::t_f132aa8ed68830 36-38,61-63
+  s_dc1469901ed849::t_e214ac9afaa1fc 65-70
+  s_dc1469901ed849::t_59de029316f89d 72-76
+  s_dc1469901ed849::t_bef0625bb797e1 78-81
+  s_dc1469901ed849::t_ee6f1b82f5018f 83
+  s_dc1469901ed849::t_60fb878e86575e 85-87
+  s_dc1469901ed849::t_8b919f06b14a80 89
+  s_dc1469901ed849::t_e6f899918a9174 91-93,98-100
+  s_dc1469901ed849::t_fae04212bb6950 102-103
+  s_dc1469901ed849::t_0a0aab836a3918 112
+  s_dc1469901ed849::t_06a93fc6886c8d 114-116
+  s_dc1469901ed849::t_0c3b62ebac7bd5 1-16,25-29,39-60,94-97
+tests/test_guard_capture_assignments.py
+  s_f3d229b8a0c585::t_9d37ce61775764 1-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "22179d29d4715ba21b4413398b82dd04928296ac",
+  "prompts": {},
+  "sessions": {
+    "s_dc1469901ed849": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_151406_f8c6c8",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_f3d229b8a0c585": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_194815_53936d",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
