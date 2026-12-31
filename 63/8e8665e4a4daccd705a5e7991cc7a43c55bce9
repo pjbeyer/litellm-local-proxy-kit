@@ -1,0 +1,45 @@
+specs/001-hermes-eval-attribution/analysis.md
+  s_27d8ddc5bb4c9b::t_ea25b085647779 1-31
+specs/001-hermes-eval-attribution/clarifications.md
+  s_27d8ddc5bb4c9b::t_323c1be3a298fa 1-14
+specs/001-hermes-eval-attribution/quickstart.md
+  s_27d8ddc5bb4c9b::t_efbd1dd7d67d6a 1-32
+specs/001-hermes-eval-attribution/contracts/attribution.md
+  s_3645178f4f0129::t_39a3c64d6a68c2 1-27
+specs/001-hermes-eval-attribution/checklists/attribution.md
+  s_3645178f4f0129::t_3fc8c239a0bca3 1-26
+specs/001-hermes-eval-attribution/data-model.md
+  s_3645178f4f0129::t_fac2ea11b2a448 1-24
+specs/001-hermes-eval-attribution/plan.md
+  s_27d8ddc5bb4c9b::t_00459310a9a7a5 1-44
+specs/001-hermes-eval-attribution/tasks.md
+  s_27d8ddc5bb4c9b::t_743ac364203e34 1-61
+.specify/memory/constitution.md
+  s_27d8ddc5bb4c9b::t_02370e6b5c3ffc 1-39
+specs/001-hermes-eval-attribution/research.md
+  s_27d8ddc5bb4c9b::t_dba3944178a845 1-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "638e8665e4a4daccd705a5e7991cc7a43c55bce9",
+  "prompts": {},
+  "sessions": {
+    "s_27d8ddc5bb4c9b": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261124_152827_44716a",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_3645178f4f0129": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261124_145854_5e291b",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
