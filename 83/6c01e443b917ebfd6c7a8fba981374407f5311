@@ -1,0 +1,27 @@
+.beads/hooks/post-checkout
+  s_b1a18a0bb18a46::t_51ed7f081626fa 2,59
+.beads/hooks/post-merge
+  s_b1a18a0bb18a46::t_d33e380822e258 2,59
+.beads/hooks/pre-commit
+  s_b1a18a0bb18a46::t_bf3dd204269df0 2,59
+.beads/hooks/pre-push
+  s_b1a18a0bb18a46::t_4f9a7fe724b773 2,59
+.beads/hooks/prepare-commit-msg
+  s_b1a18a0bb18a46::t_895cd9a393c498 2,59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "836c01e443b917ebfd6c7a8fba981374407f5311",
+  "prompts": {},
+  "sessions": {
+    "s_b1a18a0bb18a46": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261103_122930_556d2b",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
