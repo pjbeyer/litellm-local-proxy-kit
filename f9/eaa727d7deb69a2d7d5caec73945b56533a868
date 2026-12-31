@@ -1,0 +1,35 @@
+integrations/hermes/proxy-lifecycle-guard/guard.py
+  s_f3d229b8a0c585::t_a2d60548edb3fc 2377-2378
+  s_f3d229b8a0c585::t_0626c3dde71e91 2314-2376,2379-2401
+  s_f3d229b8a0c585::t_267d9738192ec5 2613-2619
+integrations/hermes/proxy-lifecycle-guard/README.md
+  s_f0ee9eb48ce45a::t_3a6d4303079c5b 28-31
+  s_f3d229b8a0c585::t_acfd1053b98f1b 37-43
+  s_f0ee9eb48ce45a::t_30b5831eda4274 25-27
+  s_f3d229b8a0c585::t_a4648aa8c23328 44
+  s_f3d229b8a0c585::t_01df832fe03ff3 10-24,32-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "f9eaa727d7deb69a2d7d5caec73945b56533a868",
+  "prompts": {},
+  "sessions": {
+    "s_f0ee9eb48ce45a": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_105343_e6b3b4",
+        "model": "unknown"
+      },
+      "human_author": null
+    },
+    "s_f3d229b8a0c585": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_194815_53936d",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
