@@ -1,0 +1,248 @@
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.12.md
+  s_b40f90bcdde456::t_1769d776e7cb3f 1-17
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-06.md
+  s_d2707daf9cbc72::t_d36482c68a4a35 1-42
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-08.md
+  s_13144d3a00564c::t_5bf7fb874719dc 1-23
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.13.md
+  s_13144d3a00564c::t_04333ac8b3cfa7 1-15
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-02.md
+  s_0a99e7d9dde142::t_6380f81d3b652f 1-38
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-04.md
+  s_66b737e7bf3f56::t_34cd65d5fcdd1d 1-31
+specs/002-prod-db-virtual-key-adoption/spec.md
+  s_29e490d9355349::t_147b93bd0d7794 7,16,18,29-30,40,52,54,59-60,64,74,78,80,82,86,91-92,96,102-125,142-149,231
+  s_e87804aaf59bef::t_810d8522afd1de 138
+  s_29e490d9355349::t_d496aa9d639785 150-152
+  s_be983d173730bd::t_789328c97c9609 126-137,139-141,153-162,164-174,179,181,188-192,198-199,206,208,210-211,227,235-237,241-245,250-251
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-07.md
+  s_b40f90bcdde456::t_298d783a310523 1-24,27
+  s_13144d3a00564c::t_97acdb577cafc3 25-26
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-05.md
+  s_f91e29ea9b393f::t_970406a3d5ad09 1-42
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-13.md
+  s_e87804aaf59bef::t_e1f8db6a3c5ae2 1-36
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.18.md
+  s_e87804aaf59bef::t_b77b20350d6c9a 1-25
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.10.md
+  s_d2707daf9cbc72::t_cffd1cf954d39d 1-24
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.9.md
+  s_f91e29ea9b393f::t_cf1ba3beeacd0a 1-17
+specs/002-prod-db-virtual-key-adoption/checklists/security.md
+  s_13144d3a00564c::t_412f5cfa76134b 95-103
+  s_f91e29ea9b393f::t_3d149bfe886608 62-66,68-72
+  s_66b737e7bf3f56::t_9903c75f29d765 45-53
+  s_d2707daf9cbc72::t_ff27dae2323a67 67
+  s_e87804aaf59bef::t_37a82e68c02f5d 136-141
+  s_29e490d9355349::t_3f0aa673741a07 181-187
+  s_f91e29ea9b393f::t_8bbd61a0631b0b 54-61
+  s_d2707daf9cbc72::t_122efff3bcb661 73-94
+  s_4f74b1117bfb54::t_19dce7bbd5d7f3 170-173
+  s_66b737e7bf3f56::t_67685d0b2cab79 42-44
+  s_29e490d9355349::t_3dfb7a0fd5e282 188-190
+  s_be983d173730bd::t_bb79f750ec810a 26-41,104-135,142-169,174-180,191-204,208-209
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-03.md
+  s_66b737e7bf3f56::t_83476f3ec10373 1-33
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.11.md
+  s_b40f90bcdde456::t_fe6ad6dd21b274 1-34
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.8.md
+  s_66b737e7bf3f56::t_6325284fea13bb 1-21
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.22.md
+  s_e97ccb550d1545::t_f6e63c03811408 1-15
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-17.md
+  s_e97ccb550d1545::t_f755d75ce45450 1-18
+specs/002-prod-db-virtual-key-adoption/contracts/provisioning.md
+  s_a33c7c49d2fe4c::t_7718f17c7f95ff 3-4
+specs/002-prod-db-virtual-key-adoption/contracts/telemetry-record.md
+  s_a33c7c49d2fe4c::t_2408f5d09f3fc3 3-4
+specs/002-prod-db-virtual-key-adoption/contracts/validation-matrix.md
+  s_a33c7c49d2fe4c::t_dd559ed32d783b 3-4
+specs/002-prod-db-virtual-key-adoption/contracts/wrapper-db-gate.md
+  s_a33c7c49d2fe4c::t_994a52b1b1c51c 3-4
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.14.md
+  s_614502fd4d31bc::t_dbf0fe67897940 1-17
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.17.md
+  s_19a8a975dcefe6::t_0fcdf2c8dcaf7f 1-31
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.23.md
+  s_4c4a1086503b09::t_3e68d020b4cb3a 1-31
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.24.md
+  s_a3ba87de866fc6::t_78ff16d71b0bcc 1-11
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.26.md
+  s_e969083a4a5ac2::t_dcb3b55144b7d2 1-37
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.27.md
+  s_9d335df8bf600d::t_7c352940e8b0e0 1-37
+specs/002-prod-db-virtual-key-adoption/red-team-dispositions-0.28.md
+  s_be983d173730bd::t_750fa49878d49c 1-61
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-09.md
+  s_614502fd4d31bc::t_da8f962377b006 1-51
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-12.md
+  s_19a8a975dcefe6::t_9d00ecaa19ce17 1-44
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-15.md
+  s_2002993719cc71::t_14bb396df244cd 1-35
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-18.md
+  s_4c4a1086503b09::t_81b1724fcd10ff 1-56
+specs/002-prod-db-virtual-key-adoption/red-team-findings-2026-11-27-19.md
+  s_a3ba87de866fc6::t_04451d74cffb2a 1-9
+specs/002-prod-db-virtual-key-adoption/research.md
+  s_a33c7c49d2fe4c::t_b4952ffae8634e 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "555428eec0d28cb6adf291bcc19241f0da531aeb",
+  "prompts": {},
+  "sessions": {
+    "s_0a99e7d9dde142": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_145117_a6b87e",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_13144d3a00564c": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_153810_b0bf82",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_19a8a975dcefe6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21f71-eb50-7dc1-9be7-c33386e9334f",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_2002993719cc71": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_195010_ce77e5",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_29e490d9355349": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261129_214127_4f44ff",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_4c4a1086503b09": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_211640_6d3a3c",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_4f74b1117bfb54": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_212239_4474a2",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_614502fd4d31bc": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_182148_95da13",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_66b737e7bf3f56": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_145904_38d032",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_9d335df8bf600d": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261130_210314_73dbe1",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_a33c7c49d2fe4c": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_145521_76845c",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_a3ba87de866fc6": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261128_061227_a07d9e",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_b40f90bcdde456": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_152709_b39366",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_be983d173730bd": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261201_122739_45feb4",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_d2707daf9cbc72": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_151853_39ccb8",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_e87804aaf59bef": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_191040_6bb59d",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_e969083a4a5ac2": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261129_214357_9e3c95",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_e97ccb550d1545": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21fde-d96a-78b0-b79c-6635e8347862",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_f91e29ea9b393f": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_151022_f29cea",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
