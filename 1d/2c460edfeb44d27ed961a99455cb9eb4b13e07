@@ -1,0 +1,19 @@
+.specify/extensions/spec-validate/spec-validate-config.yml
+  s_cf2554aaa22366::t_3c7c7f8c10dfba 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "1d2c460edfeb44d27ed961a99455cb9eb4b13e07",
+  "prompts": {},
+  "sessions": {
+    "s_cf2554aaa22366": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261127_053905_cd4bca",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
