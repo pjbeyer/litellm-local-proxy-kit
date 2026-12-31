@@ -1,0 +1,51 @@
+specs/003-restart-controller/contracts/controller.md
+  s_f7f9d6a80c06d8::t_c785a2c5c8d8df 250
+docs/project-tooling.md
+  s_1a8a76a61d90b8::t_c54c8b0387c57f 87-92
+specs/003-restart-controller/tasks.md
+  s_f7f9d6a80c06d8::t_051227f9bb4e70 8-13,19
+specs/003-restart-controller/checklists/requirements.md
+  s_f7f9d6a80c06d8::t_a799419e57e65e 5-10
+tests/test_speckit_gate.py
+  s_f7f9d6a80c06d8::t_6d6d9b8af334d5 7
+  s_f7f9d6a80c06d8::t_7c2e92c92c390d 249-252,254-258,264-268,271
+  s_f7f9d6a80c06d8::t_b28016ebc2a926 79-88
+  s_f7f9d6a80c06d8::t_6f19a4e79ecc84 172-175
+.specify/extensions/spec-validate/scripts/powershell/write-approval-state.ps1
+  s_f7f9d6a80c06d8::t_8e103c84a59a10 72
+  s_f7f9d6a80c06d8::t_832628a7e135ea 21-27,30
+  s_f7f9d6a80c06d8::t_7b10713cd6de3b 50-67,69-71,73-84
+specs/003-restart-controller/analysis.md
+  s_f7f9d6a80c06d8::t_141160ac9afa86 15-25
+specs/003-restart-controller/plan.md
+  s_f7f9d6a80c06d8::t_d2b4be8aab6915 63-64
+  s_f7f9d6a80c06d8::t_8fd6bde7a4042c 30-53
+.specify/extensions/spec-validate/scripts/powershell/check-gate.ps1
+  s_f7f9d6a80c06d8::t_430d1a4589dfa6 47-50
+.specify/extensions/spec-validate/scripts/bash/check-gate.sh
+  s_f7f9d6a80c06d8::t_12e52aaab0f9d3 41-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "1a15b7ef9943bd1d65cc799304ba328bbbd12304",
+  "prompts": {},
+  "sessions": {
+    "s_1a8a76a61d90b8": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261126_165231_8defac",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_f7f9d6a80c06d8": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261126_181317_34cc61",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
