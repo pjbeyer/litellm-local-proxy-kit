@@ -1,0 +1,209 @@
+.specify/extensions/spec-validate/scripts/powershell/check-gate.ps1
+  s_dc1469901ed849::t_49fba80629c314 20-96
+  s_dc1469901ed849::t_c8784d286d47b0 17-19
+  s_dc1469901ed849::t_1e6b9f55eae5ca 97-99
+.specify/extensions/security-review/scripts/bash/detect-changed-files.sh
+  s_dc1469901ed849::t_1e4c9cbef7489c 94,101,105,119,125-126,132-133,149-229,238,240,254
+  s_dc1469901ed849::t_70f2f95d17771e 91-93
+  s_dc1469901ed849::t_1acbbdae281b43 95-100
+  s_dc1469901ed849::t_72fdc583aa00c6 102-104
+  s_dc1469901ed849::t_e53f1a5def5f7b 106-108,116-118
+  s_dc1469901ed849::t_713bc1838b815f 120-124
+  s_dc1469901ed849::t_2f6b835073a966 127-131
+  s_dc1469901ed849::t_0e134928ead9e8 134-136,146-148
+  s_dc1469901ed849::t_c4cb35f0128069 230-232,235-237
+  s_dc1469901ed849::t_64aae5336e071f 239
+  s_dc1469901ed849::t_5b396f7fab7eca 241-243,251-253
+  s_dc1469901ed849::t_9bec428a5df200 255-256
+  s_dc1469901ed849::t_cf773d79fedee7 1-90,109-115,137-145,233-234,244-250
+.specify/.gitignore
+  s_f0ee9eb48ce45a::t_b6c0e110f8a9f5 1-12
+.specify/extensions.yml
+  s_f0ee9eb48ce45a::t_535c7186282042 1-80
+.specify/extensions/.registry
+  s_364c912c65c52b::t_61b7bad7a5b286 1-76
+.specify/extensions/red-team/.gitignore
+  s_364c912c65c52b::t_644e66bc64ef26 1-16
+.specify/extensions/red-team/CHANGELOG.md
+  s_364c912c65c52b::t_5c2f4f19ce0093 1-65
+.specify/extensions/red-team/LICENSE
+  s_364c912c65c52b::t_d2b23efb8361d5 1-21
+.specify/extensions/red-team/README.md
+  s_364c912c65c52b::t_d4f2c2dbdcd978 1-203
+.specify/extensions/red-team/commands/red-team-gate.md
+  s_364c912c65c52b::t_99bfa2ad096734 1-216
+.specify/extensions/red-team/commands/red-team.md
+  s_364c912c65c52b::t_94c9c570d1aa01 1-292
+.specify/extensions/red-team/config-template.yml
+  s_364c912c65c52b::t_8c32eb1685909f 1-102
+.specify/extensions/red-team/extension.yml
+  s_364c912c65c52b::t_e5a6cfe980d0d7 1-56
+.specify/extensions/red-team/red-team-lenses.yml
+  s_364c912c65c52b::t_7687cb8ae2334f 1-59
+.specify/extensions/security-review/.gitignore
+  s_364c912c65c52b::t_3062736ad9a796 1-95
+.specify/extensions/security-review/CHANGELOG.md
+  s_364c912c65c52b::t_57f741024e8248 1-34
+.specify/extensions/security-review/CONTRIBUTING.md
+  s_364c912c65c52b::t_b99ffefbba4089 1-52
+.specify/extensions/security-review/LICENSE
+  s_a47cd3f69b8622::t_4ead71f78b6d62 1-21
+.specify/extensions/security-review/README.md
+  s_a47cd3f69b8622::t_9ecf02a8e07c06 1-638
+.specify/extensions/security-review/commands/init.md
+  s_a47cd3f69b8622::t_721c462ef8debf 1-102
+.specify/extensions/security-review/commands/security-review-apply.md
+  s_a47cd3f69b8622::t_a60765d25347cd 1-167
+.specify/extensions/security-review/commands/security-review-branch.md
+  s_a47cd3f69b8622::t_858fbac8ee2fed 1-207
+.specify/extensions/security-review/commands/security-review-export.md
+  s_a47cd3f69b8622::t_2d0e54f52a1e7a 1-200
+.specify/extensions/security-review/commands/security-review-followup.md
+  s_a47cd3f69b8622::t_6340916763c8d4 1-247
+.specify/extensions/security-review/commands/security-review-plan.md
+  s_a47cd3f69b8622::t_2909782f8b1b98 1-198
+.specify/extensions/security-review/commands/security-review-tasks.md
+  s_a47cd3f69b8622::t_e6b55b30e923a8 1-199
+.specify/extensions/security-review/commands/security-review.md
+  s_a47cd3f69b8622::t_5c07f805ca3028 1-801
+.specify/extensions/security-review/config-template.yml
+  s_a47cd3f69b8622::t_b3547d99a5255a 1-317
+.specify/extensions/security-review/extension.yml
+  s_a47cd3f69b8622::t_a29963ecdb103e 1-62
+.specify/extensions/security-review/scripts/test-install.sh
+  s_a47cd3f69b8622::t_d0469760eaa945 1-114
+.specify/extensions/spec-validate/.gitignore
+  s_a47cd3f69b8622::t_3197913fd59a98 1-2
+.specify/extensions/spec-validate/CHANGELOG.md
+  s_a47cd3f69b8622::t_2d8c3cfda1d185 1-33
+.specify/extensions/spec-validate/LICENSE
+  s_a47cd3f69b8622::t_6e24a9245ee22d 1-21
+.specify/extensions/spec-validate/extension.yml
+  s_a47cd3f69b8622::t_deeef49970fe05 1-63
+.specify/extensions/spec-validate/scripts/bash/compute-hash.sh
+  s_f0ee9eb48ce45a::t_1a0c5459349016 1-36
+.specify/extensions/spec-validate/scripts/powershell/compute-hash.ps1
+  s_f0ee9eb48ce45a::t_0b2c3b526b1ed8 1-27
+.specify/extensions/spec-validate/templates/approval-summary.md
+  s_a47cd3f69b8622::t_9ae00e6fd28270 1-30
+.specify/extensions/spec-validate/templates/distractor-patterns.yml
+  s_a47cd3f69b8622::t_a36ef88724da38 1-35
+.specify/extensions/verify-tasks/.gitignore
+  s_a47cd3f69b8622::t_26960656c084a2 1-16
+.specify/extensions/verify-tasks/.markdownlint.json
+  s_a47cd3f69b8622::t_b5bcd7b6359d3f 1-5
+.specify/extensions/verify-tasks/.specifyignore
+  s_a47cd3f69b8622::t_efab7a41e58e22 1-23
+.specify/extensions/verify-tasks/CHANGELOG.md
+  s_a47cd3f69b8622::t_94c8d1b2e32d26 1-40
+.specify/extensions/verify-tasks/LICENSE
+  s_a47cd3f69b8622::t_512bf11f86e384 1-21
+.specify/extensions/verify-tasks/README.md
+  s_a47cd3f69b8622::t_017cecdcb347d8 1-234
+.specify/extensions/verify-tasks/commands/speckit.verify-tasks.md
+  s_a47cd3f69b8622::t_298ac3b974b3cf 1-221
+.specify/extensions/verify-tasks/extension.yml
+  s_a47cd3f69b8622::t_b8a3cfdd310662 1-40
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/checklists/requirements.md
+  s_a47cd3f69b8622::t_87213ef0f9c8c5 1-36
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/contracts/command-interface.md
+  s_a47cd3f69b8622::t_53e07446db1c58 1-171
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/data-model.md
+  s_a47cd3f69b8622::t_929f5538439b1b 1-152
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/plan.md
+  s_a47cd3f69b8622::t_437e124aae7082 1-100
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/quickstart.md
+  s_a47cd3f69b8622::t_8e2a1111f917fe 1-125
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/research.md
+  s_a47cd3f69b8622::t_cbb9b731fa8692 1-157
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/spec.md
+  s_a47cd3f69b8622::t_9087bef105d5d3 1-201
+.specify/extensions/verify-tasks/specs/001-verify-tasks-phantom/tasks.md
+  s_a47cd3f69b8622::t_6a225db76b33a8 1-223
+.specify/init-options.json
+  s_a47cd3f69b8622::t_83329683de108b 1-9
+.specify/integration.json
+  s_a47cd3f69b8622::t_a570e849ee5a38 1-15
+.specify/integrations/hermes.manifest.json
+  s_a47cd3f69b8622::t_da83c30f72f9c7 1-6
+.specify/integrations/speckit.manifest.json
+  s_a47cd3f69b8622::t_6e961277858bfb 1-19
+.specify/memory/constitution.md
+  s_a47cd3f69b8622::t_76eff59abd0763 1-119
+.specify/presets/.registry
+  s_a47cd3f69b8622::t_b506b68162aa15 1-23
+.specify/presets/explicit-task-dependencies/CHANGELOG.md
+  s_a47cd3f69b8622::t_4d8010a42550c8 1-10
+.specify/presets/explicit-task-dependencies/LICENSE
+  s_a47cd3f69b8622::t_d656fb36fba0cc 1-21
+.specify/presets/explicit-task-dependencies/README.md
+  s_a47cd3f69b8622::t_94321f21623a41 1-39
+.specify/presets/explicit-task-dependencies/preset.yml
+  s_a47cd3f69b8622::t_4b4a18e559d260 1-33
+.specify/scripts/bash/check-prerequisites.sh
+  s_a47cd3f69b8622::t_a0edc84d8934e3 1-243
+.specify/scripts/bash/common.sh
+  s_a47cd3f69b8622::t_abcf649596d39e 1-926
+.specify/scripts/bash/create-new-feature.sh
+  s_a47cd3f69b8622::t_53786798441968 1-420
+.specify/scripts/bash/resolve-template.sh
+  s_a47cd3f69b8622::t_5e32d436ef701a 1-57
+.specify/scripts/bash/setup-plan.sh
+  s_a47cd3f69b8622::t_b92390fb7061c3 1-85
+.specify/scripts/bash/setup-tasks.sh
+  s_a47cd3f69b8622::t_1296e37a28b739 1-94
+.specify/templates/checklist-template.md
+  s_a47cd3f69b8622::t_44bef04574f9cd 1-45
+.specify/templates/constitution-template.md
+  s_a47cd3f69b8622::t_1d4e04298818cf 1-50
+.specify/templates/plan-template.md
+  s_a47cd3f69b8622::t_cb10e9f3eb0338 1-113
+.specify/templates/spec-template.md
+  s_a47cd3f69b8622::t_8905a5218b6e80 1-131
+.specify/templates/tasks-template.md
+  s_a47cd3f69b8622::t_f4a1cb166784e8 1-252
+.specify/workflows/speckit/workflow.yml
+  s_a47cd3f69b8622::t_236203eed4019c 1-74
+.specify/workflows/workflow-registry.json
+  s_a47cd3f69b8622::t_56ed97e70786f7 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "2ae2ded1bbb787f046dee369d3ab42aeb0d22bde",
+  "prompts": {},
+  "sessions": {
+    "s_364c912c65c52b": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_101139_a32304",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_a47cd3f69b8622": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_100806_bbc0c9",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_dc1469901ed849": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_151406_f8c6c8",
+        "model": "unknown"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    },
+    "s_f0ee9eb48ce45a": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261125_105343_e6b3b4",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
