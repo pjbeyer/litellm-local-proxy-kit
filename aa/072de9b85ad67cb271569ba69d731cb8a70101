@@ -1,0 +1,19 @@
+docs/isolated-rc-pilot-result.md
+  s_b5f20ba3d78036::t_e82492314b8559 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "aa072de9b85ad67cb271569ba69d731cb8a70101",
+  "prompts": {},
+  "sessions": {
+    "s_b5f20ba3d78036": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "20261104_153718_9617ca",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
